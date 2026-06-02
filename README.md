@@ -1,0 +1,2 @@
+# Zokir
+Uzb tv zokir
